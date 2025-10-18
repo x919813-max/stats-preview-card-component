@@ -1,0 +1,479 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  padding: 1rem;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: row;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+  max-width: 900px;
+  animation: fadeIn 1.2s ease;
+}
+
+.card-content {
+  flex: 1;
+  padding: 3rem;
+}
+
+.card-image {
+  flex: 1;
+  background: url('dashboard.jpg') center/cover no-repeat;
+  position: relative;
+}
+
+.card-image::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(42, 8, 69, 0.5);
+  mix-blend-mode: multiply;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1.2rem;
+  line-height: 1.3;
+}
+
+h1 span {
+  color: #b58eff;
+  text-shadow: 0 0 10px rgba(181, 142, 255, 0.8);
+}
+
+p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.stats {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.stat {
+  transition: all 0.3s ease;
+}
+
+.stat:hover {
+  transform: scale(1.1);
+}
+
+.stat h2 {
+  color: #e3d1ff;
+  font-size: 1.7rem;
+}
+
+.stat p {
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column-reverse;
+    max-width: 90%;
+  }
+
+  .card-content {
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 1.7rem;/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background Image */
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+  filter: brightness(0.45) blur(2px);
+  z-index: -2;
+}
+
+/* Transparent Overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: -1;
+}
+
+/* Card Content */
+.content {
+  max-width: 600px;
+  padding: 25px 30px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+h1 {
+  font-size: 2.3rem;
+  color: #80d8ff;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+  line-height: 1.8;
+}
+
+/* Simple Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+  }
+
+  .stats {
+    justify-content: space-around;
+  }
+}@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(135deg, #1b2735, #090a0f);
+  overflow: hidden;
+}
+
+/* Background Overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 30%, rgba(0, 191, 255, 0.15), transparent 60%);
+  z-index: -2;
+}
+
+/* Card */
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 550px;
+  padding: 35px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 40px rgba(0, 191, 255, 0.2);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Image */
+.hero-img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  opacity: 0.85;
+  transition: opacity 0.3s ease;
+}
+
+.hero-img:hover {
+  opacity: 1;
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: #80d8ff;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #e0e0e0;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* Button */
+.btn {
+  background: linear-gradient(135deg, #00bcd4, #2196f3);
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 191, 255, 0.3);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.6);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Lexend+Deca&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(233, 47%, 7%);
+  color: white;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+/* Card layout */
+.card {
+  display: flex;
+  flex-direction: row;
+  background-color: hsl(244, 38%, 16%);
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 1000px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Text side */
+.text-section {
+  flex: 1;
+  padding: 60px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.text-section h1 {
+  font-size: 2.2rem;
+  line-height: 1.3;
+  margin-bottom: 25px;
+}
+
+.text-section h1 span {
+  color: hsl(277, 64%, 61%);
+}
+
+.text-section p {
+  font-size: 15px;
+  color: hsla(0, 0%, 100%, 0.75);
+  line-height: 1.7;
+  margin-bottom: 50px;
+  font-family: 'Lexend Deca', sans-serif;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.stat h2 {
+  font-size: 1.5rem;
+  color: white;
+}
+
+.stat p {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: hsla(0, 0%, 100%, 0.6);
+  margin-top: 5px;
+  letter-spacing: 1px;
+}
+
+/* Image section */
+.image-section {
+  flex: 1;
+  background: linear-gradient(
+      rgba(170, 92, 219, 0.5),
+      rgba(170, 92, 219, 0.5)
+    ),
+    url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80')
+      center/cover no-repeat;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .text-section {
+    padding: 40px 30px;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .image-section {
+    height: 250px;
+  }
+}
+@media (max-width: 600px) {
+  .content {
+    width: 90%;
+    padding: 25px;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+}* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #0a0c1b;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background-color: #1c1938;
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 900px;
+}
+
+.text {
+  padding: 2.5rem;
+  flex: 1;
+}
+
+.text h1 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.text p {
+  color: #aaa;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.stats strong {
+  display: block;
+  color: white;
+  font-size: 1.4rem;
+}
+
+/* 🔸 الصورة الجديدة هنا */
+.image {
+  flex: 1;
+  background-image: linear-gradient(rgba(170, 92, 219, 0.6), rgba(170, 92, 219, 0.6)),
+                    url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f');
+  background-size: cover;
+  background-position: center;
+}

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Insights Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="card-content">
+        <h1>Gain <span>insights</span> that boost your growth</h1>
+        <p>
+          Transform raw data into valuable decisions.  
+          Smart analytics help you move faster, plan smarter,  
+          and grow your business with confidence.
+        </p>
+        <div class="stats">
+          <div class="stat">
+            <h2>10K+</h2>
+            <p>Clients</p>
+          </div>
+          <div class="stat">
+            <h2>250+</h2>
+            <p>Projects</p>
+          </div>
+          <div class="stat">
+            <h2>15M+</h2>
+            <p>Queries</p>
+          </div>
+        </div>
+      </div>
+      <div class="card-image"></div>
+    </div>
+  </div>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stats Preview Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="content">
+    <h1>Powerful Design Stats</h1>
+    <p>Discover the beauty of modern web design with clean layouts, smooth effects, and elegant transparency.</p>
+  </div>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Stats Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="content">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" alt="Analytics" class="hero-img">
+    <h1>Elevate Your Digital Presence</h1>
+    <p>Transform your business with insightful data visualization and modern design aesthetics.</p>
+    <button class="btn">View Insights</button>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Stats Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="content">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" alt="Analytics" class="hero-img">
+    <h1>Elevate Your Digital Presence</h1>
+    <p>Transform your business with insightful data visualization and modern design aesthetics.</p>
+    <button class="btn">View Insights</button>
+  </div>
+</body>
+</html>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Lexend+Deca&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(233, 47%, 7%);
+  color: white;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+/* Card layout */
+.card {
+  display: flex;
+  flex-direction: row;
+  background-color: hsl(244, 38%, 16%);
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 1000px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Text side */
+.text-section {
+  flex: 1;
+  padding: 60px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.text-section h1 {
+  font-size: 2.2rem;
+  line-height: 1.3;
+  margin-bottom: 25px;
+}
+
+.text-section h1 span {
+  color: hsl(277, 64%, 61%);
+}
+
+.text-section p {
+  font-size: 15px;
+  color: hsla(0, 0%, 100%, 0.75);
+  line-height: 1.7;
+  margin-bottom: 50px;
+  font-family: 'Lexend Deca', sans-serif;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.stat h2 {
+  font-size: 1.5rem;
+  color: white;
+}
+
+.stat p {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: hsla(0, 0%, 100%, 0.6);
+  margin-top: 5px;
+  letter-spacing: 1px;
+}
+
+/* Image section */
+.image-section {
+  flex: 1;
+  background: linear-gradient(
+      rgba(170, 92, 219, 0.5),
+      rgba(170, 92, 219, 0.5)
+    ),
+    url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80')
+      center/cover no-repeat;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .text-section {
+    padding: 40px 30px;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .image-section {
+    height: 250px;
+  }
+}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stats Preview Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <div class="text">
+      <h1>Get insights that help your business grow.</h1>
+      <p>Discover the benefits of data analytics and make better decisions regarding revenue, customer experience, and overall efficiency.</p>
+      <div class="stats">
+        <div><strong>10k+</strong><br>Companies</div>
+        <div><strong>314</strong><br>Templates</div>
+        <div><strong>12M+</strong><br>Queries</div>
+      </div>
+    </div>
+    <div class="image"></div>
+  </div>
+</body>
+</html>
